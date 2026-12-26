@@ -19,6 +19,15 @@ AMBA AXI4-Lite is a lightweight, single-beat memory-mapped bus interface derived
 - **Hold (Min Path):** **+0.46 ns (MET)**[span_12](start_span)[span_12](end_span)
 - **Reports:** `pd/timing_max.rpt` and `pd/timing_min.rpt`[span_13](start_span)[span_13](end_span)[span_14](start_span)[span_14](end_span)[span_15](start_span)[span_15](end_span)[span_16](start_span)[span_16](end_span)
 
+## Visual Artifacts
+
+### RTL-to-GDSII Flow
+![RTL-to-GDSII Flow](tb/rtl_to_gdsii.png)
+
+### Simulation Waveforms
+![Simulation Waveforms](tb/waveforms.png)
+
+
 ## Repository Structure
 ```text
 .
@@ -50,10 +59,6 @@ AMBA AXI4-Lite is a lightweight, single-beat memory-mapped bus interface derived
     ├── sky130A.lyp
     ├── tb_axi4_lite_slave.v
     └── waveforms.png
-## Visual Artifacts
 
-### RTL-to-GDSII Flow
-![RTL-to-GDSII Flow](tb/rtl_to_gdsii.png)
 
-### Simulation Waveforms
-![Simulation Waveforms](tb/waveforms.png)
+
