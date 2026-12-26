@@ -1,0 +1,28 @@
+Startpoint: _534_ (rising edge-triggered flip-flop clocked by aclk)
+Endpoint: _534_ (rising edge-triggered flip-flop clocked by aclk)
+Path Group: aclk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock aclk (rise edge)
+   0.39    0.39   clock network delay (propagated)
+   0.00    0.39 ^ _534_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.33    0.73 ^ _534_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.10    0.83 ^ _362_/X (sky130_fd_sc_hd__and2_0)
+   0.00    0.83 ^ _534_/D (sky130_fd_sc_hd__dfrtp_1)
+           0.83   data arrival time
+
+   0.00    0.00   clock aclk (rise edge)
+   0.39    0.39   clock network delay (propagated)
+   0.00    0.39   clock reconvergence pessimism
+           0.39 ^ _534_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.02    0.37   library hold time
+           0.37   data required time
+---------------------------------------------------------
+           0.37   data required time
+          -0.83   data arrival time
+---------------------------------------------------------
+           0.46   slack (MET)
+
+
